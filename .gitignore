@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+# a local clone of thermalright-trcc-linux for reference
+thermalright-trcc-linux/

@@ -1,0 +1,6 @@
+pyusb>=1.2
+Pillow>=8.0
+# bundles libusb-1.0 (needed on Windows/macOS; on Linux the system libusb is used)
+libusb-package; sys_platform != "linux"
+# optional, only for --backend hid:
+# hidapi
